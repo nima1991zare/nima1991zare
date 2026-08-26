@@ -1,9 +1,9 @@
-﻿<img src="assets/rain-header.svg" width="100%" alt="Nima Zare — Full-Stack × automation Developer"/>
+﻿<img src="assets/rain-header.svg" width="100%" alt="Nima Zare — Full-Stack and Back-End Developer"/>
 
 <div align="center">
 
 <a href="https://github.com/nima1991zare">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=00FF41&center=true&vCenter=true&width=700&lines=%3E+whoami;Full-Stack+Developer+from+Iran+%F0%9F%87%AE%F0%9F%87%B7;automation+%26+Back-End+Engineer;Python+%C2%B7+TensorFlow+%C2%B7+Computer+Vision;Telegram+Bots+%C2%B7+Crypto+Payment+Automation;Django+%C2%B7+FastAPI+%C2%B7+PostgreSQL+%C2%B7+Docker;I+ship+production+code+that+actually+works_" alt="typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=00FF41&center=true&vCenter=true&width=700&lines=%3E+whoami;Full-Stack+Developer+from+Iran+%F0%9F%87%AE%F0%9F%87%B7;Back-End+%26+Systems+Engineer;Python+%C2%B7+TensorFlow+%C2%B7+Computer+Vision;Telegram+Bots+%C2%B7+Crypto+Payment+Automation;Django+%C2%B7+FastAPI+%C2%B7+PostgreSQL+%C2%B7+Docker;I+ship+production+code+that+actually+works_" alt="typing intro"/>
 </a>
 
 <img src="https://komarev.com/ghpvc/?username=nima1991zare&style=for-the-badge&color=00ff41&label=VISITORS" alt="Profile views"/>
@@ -13,13 +13,13 @@
 
 ```python
 class NimaZare(Developer):
-    """Full-Stack × automation Developer — I turn ideas into deployed systems."""
+    """Full-Stack and Back-End Developer — I turn ideas into deployed systems."""
 
     location   = "Iran 🇮🇷"
     languages  = ["English", "Persian (فارسی)"]
-    role       = "Full-Stack Developer — automation & Back-End focus"
+    role       = "Full-Stack Developer — Back-End & Systems focus"
 
-    automation         = ["TensorFlow", "OpenCV", "Image Processing", "Computer Vision"]
+    imaging    = ["TensorFlow", "OpenCV", "Image Processing", "Computer Vision"]
     backend    = ["Python", "Django", "FastAPI", "SQLAlchemy 2.0", "PostgreSQL", "asyncio"]
     bots       = ["aiogram v3", "Telethon", "crypto-payment automation (TRON · TON)"]
     also_ships = ["Rust systems", "Flutter apps", "Godot games", "web front-ends"]
@@ -34,18 +34,18 @@ class NimaZare(Developer):
 
 ## `> ls ./what_i_do`
 
-- 🧠 **automation & Computer Vision** — TensorFlow models, OpenCV pipelines, image processing & edge detection
+- 🖼️ **Image Processing & Computer Vision** — TensorFlow workflows, OpenCV pipelines, image processing & edge detection
 - ⚙️ **Back-End Engineering** — clean, production-ready Python: Django, FastAPI, SQLAlchemy 2.0, PostgreSQL, async architectures
 - 🤖 **Telegram Bot Automation** — subscription bots, content bots, Instagram DM order automation — fully Dockerized
 - 💸 **Crypto Payment Systems** — on-chain **USDT payment verification (TRON TRC-20 + TON)** — watch-only, no private keys, auto invite links, expiry auto-kick, renewal reminders
 - 🦀 **Systems Programming** — built a Redis-compatible in-memory store in **Rust** (RESP2, 16-shard storage, TTL, pub/sub, AOF persistence)
-- 📱 **Mobile Apps** — Flutter apps for Android / iOS / Windows (calorie tracking, automation styling)
+- 📱 **Mobile Apps** — Flutter apps for Android / iOS / Windows (calorie tracking and personal styling)
 - 🎮 **Game Dev** — Godot 4 music-driven runner with offline audio analysis + HTML5 canvas games
-- 📊 **Data Dashboards** — automation-powered 14-module Streamlit dashboard automating Amazon.ae seller operations end-to-end
+- 📊 **Data Dashboards** — 14-module Streamlit dashboard automating Amazon.ae seller operations end-to-end
 
 ## `> cat tech_stack.txt`
 
-#### automation / data processing
+#### Python & Image Processing
 <p>
 <img src="https://img.shields.io/badge/Python-000600?style=for-the-badge&logo=python&logoColor=00ff41" alt="Python"/>
 <img src="https://img.shields.io/badge/TensorFlow-000600?style=for-the-badge&logo=tensorflow&logoColor=00ff41" alt="TensorFlow"/>
@@ -89,7 +89,7 @@ class NimaZare(Developer):
 |---------|-----------|-------|
 | 🔐 [**Telegram Paid-Channel Bot**](https://github.com/nima1991zare/Telegram-Paid-Channel-Subscription-Bot-with-USDT-Auto-Payment) | Sells private-channel subscriptions with **fully automated on-chain USDT verification (TRON + TON)** — watch-only, auto invite links, expiry auto-kick, renewal reminders, admin panel, EN/FA i18n | `aiogram v3` `SQLAlchemy 2.0` `APScheduler` `Docker` |
 | 🦀 [**rudis**](https://github.com/nima1991zare/rudis) | Redis-compatible in-memory key-value store built from scratch — RESP2 protocol, 16-shard storage, TTL, pub/sub, AOF persistence | `Rust` |
-| 📊 [**Amazon Dashboard**](https://github.com/nima1991zare/Amazon_Dashboard) | automation-powered **14-module dashboard** centralizing & automating end-to-end Amazon.ae seller operations | `Python` `Streamlit` `automation` |
+| 📊 [**Amazon Dashboard**](https://github.com/nima1991zare/Amazon_Dashboard) | **14-module dashboard** centralizing & automating end-to-end Amazon.ae seller operations | `Python` `Streamlit` |
 | 📈 [**Nima Trading Panel**](https://github.com/nima1991zare/Nima-Trading-Panel) | Automated crypto trading panel with charts, data pipeline and a Node server | `JavaScript` `Vite` `Tailwind` |
 | 🍎 [**Calories Counter**](https://github.com/nima1991zare/Calories-Counter) | Nutrition tracking app — food diary, **barcode scanner + OpenFoodFacts API**, recipes, biometrics, trends & reports | `Flutter` `Dart` |
 | 👗 [**Aura Stylist**](https://github.com/nima1991zare/Style-App-) | Personal stylist app — wardrobe manager, **personal color analysis**, outfit suggestion & rating engine | `Flutter` `Dart` |

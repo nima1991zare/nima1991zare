@@ -226,7 +226,7 @@
 <rect width="1000" height="400" fill="url(#vign)"/>
 <g class="hero" filter="url(#glow)">
   <text class="name" x="500" y="188">NIMA ZARE</text>
-  <text class="sub" x="500" y="232">&gt; FULL-STACK &#215; automation DEVELOPER<tspan class="cursor">_</tspan></text>
+  <text class="sub" x="500" y="232">&gt; FULL-STACK &#215; BACK-END DEVELOPER<tspan class="cursor">_</tspan></text>
   <text class="sub2" x="500" y="266">PYTHON &#183; TENSORFLOW &#183; TELEGRAM BOTS &#183; CRYPTO AUTOMATION</text>
 </g>
 <g class="scanline" opacity="0.05"><rect width="1000" height="70" fill="#00ff41"/></g>
