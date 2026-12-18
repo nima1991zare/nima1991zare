@@ -2,12 +2,12 @@
 
 <div align="center">
 
-<a href="https://github.com/nima1991zare">
+<a href="https://github.com/nimabuild">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=00FF41&center=true&vCenter=true&width=700&lines=%3E+whoami;Full-Stack+Developer+from+Iran+%F0%9F%87%AE%F0%9F%87%B7;Back-End+%26+Systems+Engineer;Python+%C2%B7+TensorFlow+%C2%B7+Computer+Vision;Telegram+Bots+%C2%B7+Crypto+Payment+Automation;Django+%C2%B7+FastAPI+%C2%B7+PostgreSQL+%C2%B7+Docker;I+ship+production+code+that+actually+works_" alt="typing intro"/>
 </a>
 
-<img src="https://komarev.com/ghpvc/?username=nima1991zare&style=for-the-badge&color=00ff41&label=VISITORS" alt="Profile views"/>
-<a href="https://nimabuilds.pythonanywhere.com/"><img src="https://img.shields.io/badge/WEBSITE-nimabuilds-00ff41?style=for-the-badge&logo=googlechrome&logoColor=black&labelColor=000600" alt="Website"/></a>
+<img src="https://komarev.com/ghpvc/?username=nimabuild&style=for-the-badge&color=00ff41&label=VISITORS" alt="Profile views"/>
+<a href="https://nimabuild.github.io/"><img src="https://img.shields.io/badge/WEBSITE-nimabuild-00ff41?style=for-the-badge&logo=googlechrome&logoColor=black&labelColor=000600" alt="Website"/></a>
 
 </div>
 
@@ -87,25 +87,25 @@ class NimaZare(Developer):
 
 | Project | What it is | Stack |
 |---------|-----------|-------|
-| 🔐 [**Telegram Paid-Channel Bot**](https://github.com/nima1991zare/Telegram-Paid-Channel-Subscription-Bot-with-USDT-Auto-Payment) | Sells private-channel subscriptions with **fully automated on-chain USDT verification (TRON + TON)** — watch-only, auto invite links, expiry auto-kick, renewal reminders, admin panel, EN/FA i18n | `aiogram v3` `SQLAlchemy 2.0` `APScheduler` `Docker` |
-| 🦀 [**rudis**](https://github.com/nima1991zare/rudis) | Redis-compatible in-memory key-value store built from scratch — RESP2 protocol, 16-shard storage, TTL, pub/sub, AOF persistence | `Rust` |
-| 📊 [**Amazon Dashboard**](https://github.com/nima1991zare/Amazon_Dashboard) | **14-module dashboard** centralizing & automating end-to-end Amazon.ae seller operations | `Python` `Streamlit` |
-| 📈 [**Nima Trading Panel**](https://github.com/nima1991zare/Nima-Trading-Panel) | Automated crypto trading panel with charts, data pipeline and a Node server | `JavaScript` `Vite` `Tailwind` |
-| 🍎 [**Calories Counter**](https://github.com/nima1991zare/Calories-Counter) | Nutrition tracking app — food diary, **barcode scanner + OpenFoodFacts API**, recipes, biometrics, trends & reports | `Flutter` `Dart` |
-| 👗 [**Aura Stylist**](https://github.com/nima1991zare/Style-App-) | Personal stylist app — wardrobe manager, **personal color analysis**, outfit suggestion & rating engine | `Flutter` `Dart` |
-| 🎵 [**Sound Dash**](https://github.com/nima1991zare/Sound-Dash-Game) | 3D music-driven auto-runner — analyzes **any MP3/OGG/WAV offline** and builds levels from beats & frequency bands | `Godot 4.4` `GDScript` |
-| 🏃 [**Draw Runner**](https://github.com/nima1991zare/Draw-runner-Game) · [▶ play live](https://nima1991zare.github.io/Draw-runner-Game/) | HTML5 canvas game — you **draw the terrain** your runner rides on. Single file, zero dependencies | `JavaScript` `Canvas` |
-| 💄 [**FAMA Cosmetics**](https://github.com/nima1991zare/Cosmetics-Website) · [🌐 view live](https://nima1991zare.github.io/Cosmetics-Website/) | Persian (RTL) online cosmetics store — catalog, product pages, vanilla front-end | `HTML` `CSS` `JS` |
-| ✅ [**TODO Java**](https://github.com/nima1991zare/TODO_Liat-JAVA) | Task management application | `Java` |
+| 🔐 [**Telegram Paid-Channel Bot**](https://github.com/nimabuild/Telegram-Paid-Channel-Subscription-Bot-with-USDT-Auto-Payment) | Sells private-channel subscriptions with **fully automated on-chain USDT verification (TRON + TON)** — watch-only, auto invite links, expiry auto-kick, renewal reminders, admin panel, EN/FA i18n | `aiogram v3` `SQLAlchemy 2.0` `APScheduler` `Docker` |
+| 🦀 [**rudis**](https://github.com/nimabuild/rudis) | Redis-compatible in-memory key-value store built from scratch — RESP2 protocol, 16-shard storage, TTL, pub/sub, AOF persistence | `Rust` |
+| 📊 [**Amazon Dashboard**](https://github.com/nimabuild/Amazon_Dashboard) | **14-module dashboard** centralizing & automating end-to-end Amazon.ae seller operations | `Python` `Streamlit` |
+| 📈 [**Nima Trading Panel**](https://github.com/nimabuild/Nima-Trading-Panel) | Automated crypto trading panel with charts, data pipeline and a Node server | `JavaScript` `Vite` `Tailwind` |
+| 🍎 [**Calories Counter**](https://github.com/nimabuild/Calories-Counter) | Nutrition tracking app — food diary, **barcode scanner + OpenFoodFacts API**, recipes, biometrics, trends & reports | `Flutter` `Dart` |
+| 👗 [**Aura Stylist**](https://github.com/nimabuild/Style-App-) | Personal stylist app — wardrobe manager, **personal color analysis**, outfit suggestion & rating engine | `Flutter` `Dart` |
+| 🎵 [**Sound Dash**](https://github.com/nimabuild/Sound-Dash-Game) | 3D music-driven auto-runner — analyzes **any MP3/OGG/WAV offline** and builds levels from beats & frequency bands | `Godot 4.4` `GDScript` |
+| 🏃 [**Draw Runner**](https://github.com/nimabuild/Draw-runner-Game) · [▶ play live](https://nimabuild.github.io/Draw-runner-Game/) | HTML5 canvas game — you **draw the terrain** your runner rides on. Single file, zero dependencies | `JavaScript` `Canvas` |
+| 💄 [**FAMA Cosmetics**](https://github.com/nimabuild/Cosmetics-Website) · [🌐 view live](https://nimabuild.github.io/Cosmetics-Website/) | Persian (RTL) online cosmetics store — catalog, product pages, vanilla front-end | `HTML` `CSS` `JS` |
+| ✅ [**TODO Java**](https://github.com/nimabuild/TODO_Liat-JAVA) | Task management application | `Java` |
 
 ## `> ./github_stats --render`
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=nima1991zare&show_icons=true&hide_border=true&bg_color=000600&title_color=00ff41&text_color=7ee787&icon_color=00ff41&ring_color=00ff41" height="165" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nima1991zare&layout=compact&hide_border=true&bg_color=000600&title_color=00ff41&text_color=7ee787&langs_count=8" height="165" alt="Top languages"/>
+<img src="https://github-readme-stats.vercel.app/api?username=nimabuild&show_icons=true&hide_border=true&bg_color=000600&title_color=00ff41&text_color=7ee787&icon_color=00ff41&ring_color=00ff41" height="165" alt="GitHub stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nimabuild&layout=compact&hide_border=true&bg_color=000600&title_color=00ff41&text_color=7ee787&langs_count=8" height="165" alt="Top languages"/>
 
-<img src="https://streak-stats.demolab.com?user=nima1991zare&hide_border=true&background=000600&ring=00ff41&fire=00ff41&currStreakLabel=00ff41&currStreakNum=d8ffe0&sideNums=d8ffe0&sideLabels=7ee787&dates=2f6836&stroke=003b00" alt="GitHub streak"/>
+<img src="https://streak-stats.demolab.com?user=nimabuild&hide_border=true&background=000600&ring=00ff41&fire=00ff41&currStreakLabel=00ff41&currStreakNum=d8ffe0&sideNums=d8ffe0&sideLabels=7ee787&dates=2f6836&stroke=003b00" alt="GitHub streak"/>
 
 </div>
 
@@ -113,8 +113,8 @@ class NimaZare(Developer):
 
 <div align="center">
 
-<a href="https://nimabuilds.pythonanywhere.com/"><img src="https://img.shields.io/badge/🌐_Website-nimabuilds.pythonanywhere.com-00ff41?style=for-the-badge&labelColor=000600" alt="Website"/></a>
-<a href="https://github.com/nima1991zare"><img src="https://img.shields.io/badge/GitHub-nimabuild-00ff41?style=for-the-badge&logo=github&logoColor=00ff41&labelColor=000600" alt="GitHub"/></a>
+<a href="https://nimabuild.github.io/"><img src="https://img.shields.io/badge/🌐_Website-nimabuilds.pythonanywhere.com-00ff41?style=for-the-badge&labelColor=000600" alt="Website"/></a>
+<a href="https://github.com/nimabuild"><img src="https://img.shields.io/badge/GitHub-nimabuild-00ff41?style=for-the-badge&logo=github&logoColor=00ff41&labelColor=000600" alt="GitHub"/></a>
 
 </div>
 
