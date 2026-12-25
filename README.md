@@ -1,5 +1,20 @@
 ﻿<img src="assets/rain-header.svg" width="100%" alt="Nima Zare — Full-Stack and Back-End Developer"/>
 
+<h1 align="center">Nima Zare ? Full-Stack Developer &amp; Product Builder</h1>
+
+<p align="center">
+  <strong>Official portfolio:</strong> <a href="https://nimabuild.podu.dev/">nimabuild.podu.dev</a><br>
+  Shiraz, Iran ? Remote worldwide ? Websites ? Web apps ? Business systems ? Automation ? Telegram bots
+</p>
+
+<p align="center">
+  <a href="https://nimabuild.podu.dev/">Portfolio</a> ?
+  <a href="https://www.linkedin.com/in/nima-zare-dev/">LinkedIn</a> ?
+  <a href="https://www.instagram.com/nimazare.dev/">Instagram</a> ?
+  <a href="mailto:nima1991zare@gmail.com">Email</a>
+</p>
+
+
 <div align="center">
 
 <a href="https://github.com/nimabuild">
@@ -7,7 +22,7 @@
 </a>
 
 <img src="https://komarev.com/ghpvc/?username=nimabuild&style=for-the-badge&color=00ff41&label=VISITORS" alt="Profile views"/>
-<a href="https://nimabuild.github.io/"><img src="https://img.shields.io/badge/WEBSITE-nimabuild-00ff41?style=for-the-badge&logo=googlechrome&logoColor=black&labelColor=000600" alt="Website"/></a>
+<a href="https://nimabuild.podu.dev/"><img src="https://img.shields.io/badge/WEBSITE-nimabuild.podu.dev-00ff41?style=for-the-badge&logo=googlechrome&logoColor=black&labelColor=000600" alt="Website"/></a>
 
 </div>
 
@@ -94,8 +109,8 @@ class NimaZare(Developer):
 | 🍎 [**Calories Counter**](https://github.com/nimabuild/Calories-Counter) | Nutrition tracking app — food diary, **barcode scanner + OpenFoodFacts API**, recipes, biometrics, trends & reports | `Flutter` `Dart` |
 | 👗 [**Aura Stylist**](https://github.com/nimabuild/Style-App-) | Personal stylist app — wardrobe manager, **personal color analysis**, outfit suggestion & rating engine | `Flutter` `Dart` |
 | 🎵 [**Sound Dash**](https://github.com/nimabuild/Sound-Dash-Game) | 3D music-driven auto-runner — analyzes **any MP3/OGG/WAV offline** and builds levels from beats & frequency bands | `Godot 4.4` `GDScript` |
-| 🏃 [**Draw Runner**](https://github.com/nimabuild/Draw-runner-Game) · [▶ play live](https://nimabuild.github.io/Draw-runner-Game/) | HTML5 canvas game — you **draw the terrain** your runner rides on. Single file, zero dependencies | `JavaScript` `Canvas` |
-| 💄 [**FAMA Cosmetics**](https://github.com/nimabuild/Cosmetics-Website) · [🌐 view live](https://nimabuild.github.io/Cosmetics-Website/) | Persian (RTL) online cosmetics store — catalog, product pages, vanilla front-end | `HTML` `CSS` `JS` |
+| 🏃 [**Draw Runner**](https://github.com/nimabuild/Draw-runner-Game) · [▶ play live](https://nimabuild.podu.dev/Draw-runner-Game/) | HTML5 canvas game — you **draw the terrain** your runner rides on. Single file, zero dependencies | `JavaScript` `Canvas` |
+| 💄 [**FAMA Cosmetics**](https://github.com/nimabuild/Cosmetics-Website) · [🌐 view live](https://nimabuild.podu.dev/Cosmetics-Website/) | Persian (RTL) online cosmetics store — catalog, product pages, vanilla front-end | `HTML` `CSS` `JS` |
 | ✅ [**TODO Java**](https://github.com/nimabuild/TODO_Liat-JAVA) | Task management application | `Java` |
 
 ## `> ./github_stats --render`
@@ -113,7 +128,7 @@ class NimaZare(Developer):
 
 <div align="center">
 
-<a href="https://nimabuild.github.io/"><img src="https://img.shields.io/badge/🌐_Website-nimabuilds.pythonanywhere.com-00ff41?style=for-the-badge&labelColor=000600" alt="Website"/></a>
+<a href="https://nimabuild.podu.dev/"><img src="https://img.shields.io/badge/🌐_Website-nimabuild.podu.dev-00ff41?style=for-the-badge&labelColor=000600" alt="Website"/></a>
 <a href="https://github.com/nimabuild"><img src="https://img.shields.io/badge/GitHub-nimabuild-00ff41?style=for-the-badge&logo=github&logoColor=00ff41&labelColor=000600" alt="GitHub"/></a>
 
 </div>
