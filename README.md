@@ -1,16 +1,16 @@
 ﻿<img src="assets/rain-header.svg" width="100%" alt="Nima Zare — Full-Stack and Back-End Developer"/>
 
-<h1 align="center">Nima Zare ? Full-Stack Developer &amp; Product Builder</h1>
+<h1 align="center">Nima Zare - Full-Stack Developer &amp; Product Builder</h1>
 
 <p align="center">
   <strong>Official portfolio:</strong> <a href="https://nimabuild.podu.dev/">nimabuild.podu.dev</a><br>
-  Shiraz, Iran ? Remote worldwide ? Websites ? Web apps ? Business systems ? Automation ? Telegram bots
+  Shiraz, Iran | Remote worldwide | Websites | Web apps | Business systems | Automation | Telegram bots
 </p>
 
 <p align="center">
-  <a href="https://nimabuild.podu.dev/">Portfolio</a> ?
-  <a href="https://www.linkedin.com/in/nima-zare-dev/">LinkedIn</a> ?
-  <a href="https://www.instagram.com/nimazare.dev/">Instagram</a> ?
+  <a href="https://nimabuild.podu.dev/">Portfolio</a> |
+  <a href="https://www.linkedin.com/in/nima-zare-dev/">LinkedIn</a> |
+  <a href="https://www.instagram.com/nimazare.dev/">Instagram</a> |
   <a href="mailto:nima1991zare@gmail.com">Email</a>
 </p>
 
