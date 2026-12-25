@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "nimabuild"
+type: software
+authors:
+  - family-names: Zare
+    given-names: Nima
+    email: nima1991zare@gmail.com
+    website: "https://nimabuild.podu.dev/"
+repository-code: "https://github.com/nimabuild/nimabuild"
+url: "https://nimabuild.podu.dev/"
+abstract: "Nima Zare - Full-Stack Developer & Product Builder in Shiraz, Iran. Official portfolio: https://nimabuild.podu.dev/ - websites, web apps, business systems, automation, Telegram bots."
+keywords:
+  - Nima Zare
+  - Full-Stack Developer
+  - nimabuild
