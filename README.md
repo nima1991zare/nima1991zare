@@ -21,7 +21,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=00FF41&center=true&vCenter=true&width=700&lines=%3E+whoami;Full-Stack+Developer+from+Iran+%F0%9F%87%AE%F0%9F%87%B7;Back-End+%26+Systems+Engineer;Python+%C2%B7+TensorFlow+%C2%B7+Computer+Vision;Telegram+Bots+%C2%B7+Crypto+Payment+Automation;Django+%C2%B7+FastAPI+%C2%B7+PostgreSQL+%C2%B7+Docker;I+ship+production+code+that+actually+works_" alt="typing intro"/>
 </a>
 
-<img src="https://komarev.com/ghpvc/?username=nimabuild&style=for-the-badge&color=00ff41&label=VISITORS" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=nima1991zare&style=for-the-badge&color=00ff41&label=VISITORS" alt="Profile views"/>
 <a href="https://nimabuild.podu.dev/"><img src="https://img.shields.io/badge/WEBSITE-nimabuild.podu.dev-00ff41?style=for-the-badge&logo=googlechrome&logoColor=black&labelColor=000600" alt="Website"/></a>
 
 </div>
@@ -117,10 +117,10 @@ class NimaZare(Developer):
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=nimabuild&show_icons=true&hide_border=true&bg_color=000600&title_color=00ff41&text_color=7ee787&icon_color=00ff41&ring_color=00ff41" height="165" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nimabuild&layout=compact&hide_border=true&bg_color=000600&title_color=00ff41&text_color=7ee787&langs_count=8" height="165" alt="Top languages"/>
+<img src="https://github-readme-stats.shion.dev/api?username=nima1991zare&show_icons=true&hide_border=true&bg_color=000600&title_color=00ff41&text_color=7ee787&icon_color=00ff41&ring_color=00ff41" height="165" alt="GitHub stats"/>
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=nima1991zare&layout=compact&hide_border=true&bg_color=000600&title_color=00ff41&text_color=7ee787&langs_count=8" height="165" alt="Top languages"/>
 
-<img src="https://streak-stats.demolab.com?user=nimabuild&hide_border=true&background=000600&ring=00ff41&fire=00ff41&currStreakLabel=00ff41&currStreakNum=d8ffe0&sideNums=d8ffe0&sideLabels=7ee787&dates=2f6836&stroke=003b00" alt="GitHub streak"/>
+<img src="https://streak-stats.demolab.com?user=nima1991zare&hide_border=true&background=000600&ring=00ff41&fire=00ff41&currStreakLabel=00ff41&currStreakNum=d8ffe0&sideNums=d8ffe0&sideLabels=7ee787&dates=2f6836&stroke=003b00" alt="GitHub streak"/>
 
 </div>
 
@@ -129,7 +129,7 @@ class NimaZare(Developer):
 <div align="center">
 
 <a href="https://nimabuild.podu.dev/"><img src="https://img.shields.io/badge/🌐_Website-nimabuild.podu.dev-00ff41?style=for-the-badge&labelColor=000600" alt="Website"/></a>
-<a href="https://github.com/nima1991zare"><img src="https://img.shields.io/badge/GitHub-nimabuild-00ff41?style=for-the-badge&logo=github&logoColor=00ff41&labelColor=000600" alt="GitHub"/></a>
+<a href="https://github.com/nima1991zare"><img src="https://img.shields.io/badge/GitHub-nima1991zare-00ff41?style=for-the-badge&logo=github&logoColor=00ff41&labelColor=000600" alt="GitHub"/></a>
 
 </div>
 
